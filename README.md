@@ -390,3 +390,11 @@ Daily metrics tracked:
 ISC
 #   d o c r - a p i  
  
+
+## Architecture
+
+See [ARCHITECTURE.md](ARCHITECTURE.md) for the backend component map, queue flow, responsibilities, and development notes.
+
+## Implementation and verification notes
+
+The architecture guide is in [ARCHITECTURE.md](ARCHITECTURE.md). The current package manifest defines a placeholder `test` script that exits with an error; automated test coverage should not be claimed until that script is replaced with real tests and they are run. The README feature list describes intended application capabilities, but each external flow (OAuth, webhooks, AI generation, GitHub writes, and email) still requires configuration and end-to-end verification in the target environment.
