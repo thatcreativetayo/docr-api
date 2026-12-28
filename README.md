@@ -390,3 +390,7 @@ Daily metrics tracked:
 ISC
 #   d o c r - a p i  
  
+
+## Architecture
+
+See [ARCHITECTURE.md](ARCHITECTURE.md) for the backend component map, queue flow, responsibilities, and development notes.
